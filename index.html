@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>每日消供新闻</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', sans-serif;
+            background: #fafafa;
+            color: #1a1a2e;
+            line-height: 1.8;
+        }
+
+        .container {
+            max-width: 720px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        /* Hero */
+        .hero {
+            min-height: 70vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 80px 0 60px;
+        }
+
+        .avatar {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #f97316, #ea580c);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 40px;
+            font-weight: 600;
+            color: #fff;
+            margin-bottom: 32px;
+            box-shadow: 0 8px 30px rgba(249, 115, 22, 0.3);
+        }
+
+        .hero h1 {
+            font-size: 48px;
+            font-weight: 700;
+            letter-spacing: -1px;
+            margin-bottom: 8px;
+        }
+
+        .hero .tagline {
+            font-size: 20px;
+            color: #f97316;
+            font-weight: 500;
+            margin-bottom: 20px;
+        }
+
+        .hero .sub {
+            font-size: 16px;
+            color: #888;
+            max-width: 480px;
+        }
+
+        /* Section */
+        .section {
+            padding: 64px 0;
+        }
+
+        .section-title {
+            font-size: 14px;
+            font-weight: 600;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            color: #f97316;
+            margin-bottom: 20px;
+        }
+
+        .section p {
+            font-size: 16px;
+            color: #444;
+            margin-bottom: 16px;
+        }
+
+        /* Divider */
+        .divider {
+            width: 40px;
+            height: 3px;
+            background: linear-gradient(90deg, #f97316, #ea580c);
+            border-radius: 2px;
+            margin-bottom: 24px;
+        }
+
+        /* Social */
+        .social {
+            padding: 40px 0 80px;
+            text-align: center;
+        }
+
+        .social-links {
+            display: flex;
+            justify-content: center;
+            gap: 16px;
+            flex-wrap: wrap;
+            margin-top: 16px;
+        }
+
+        .social-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            padding: 10px 20px;
+            border: 1px solid #e0e0e0;
+            border-radius: 8px;
+            color: #555;
+            font-size: 14px;
+            text-decoration: none;
+            transition: all 0.2s;
+        }
+
+        .social-link:hover {
+            border-color: #f97316;
+            color: #f97316;
+            background: #fff7ed;
+        }
+
+        /* Footer */
+        .footer {
+            text-align: center;
+            padding: 24px 0;
+            font-size: 13px;
+            color: #bbb;
+            border-top: 1px solid #eee;
+        }
+
+        /* Responsive */
+        @media (max-width: 600px) {
+            .hero h1 { font-size: 32px; }
+            .hero { min-height: 60vh; padding: 60px 0 40px; }
+            .section { padding: 40px 0; }
+            .social-links { gap: 10px; }
+            .social-link { padding: 8px 16px; font-size: 13px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Hero -->
+        <section class="hero">
+            <div class="avatar">消</div>
+            <h1>每日消供新闻</h1>
+            <p class="tagline">为您更新最有价值的消供行业新闻</p>
+            <p class="sub">聚焦消毒供应领域，洞察行业前沿，让每一条资讯都有温度、有深度。</p>
+        </section>
+
+        <!-- About -->
+        <section class="section">
+            <div class="section-title">关于我们</div>
+            <div class="divider"></div>
+            <p>
+                「每日消供新闻」是专注于消毒供应行业的资讯平台，致力于为行业从业者
+                提供最新、最权威、最实用的行业动态与深度解读。
+            </p>
+            <p>
+                我们深知，消毒供应是医疗安全的基石。从政策法规到技术革新，
+                从院感防控到质量管理，我们关注每一个与消供人息息相关的议题。
+            </p>
+            <p>
+                团队由资深的医疗行业编辑与消供领域专家组成，坚持真实、客观、专业的原则，
+                每日精选值得你花时间阅读的内容，帮助你在信息洪流中快速掌握核心价值。
+            </p>
+        </section>
+
+        <!-- Social -->
+        <section class="social">
+            <div class="section-title">关注我们</div>
+            <div class="social-links">
+                <a href="#" class="social-link" target="_blank">微信公众号</a>
+                <a href="#" class="social-link" target="_blank">微博</a>
+                <a href="#" class="social-link" target="_blank">今日头条</a>
+                <a href="#" class="social-link" target="_blank">Email订阅</a>
+                <a href="#" class="social-link" target="_blank">RSS</a>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            &copy; 2026 每日消供新闻. All rights reserved.
+        </footer>
+    </div>
+</body>
+</html>
